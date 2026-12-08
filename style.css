@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  background-color: #f4f1ea;
+  color: #222222;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1f2421;
+  color: #f4f1ea;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 4px solid #38a169;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  color: #cbd5e0;
+  margin-bottom: 1.5rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+nav a {
+  color: #68d391;
+  text-decoration: none;
+  border: 1px solid #68d391;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+  background-color: #68d391;
+  color: #1f2421;
+}
+
+main {
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+}
+
+.computer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid #d6d1c4;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 4px 4px 0 #d6d1c4;
+}
+
+.year {
+  display: inline-block;
+  background-color: #1f2421;
+  color: #68d391;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.card p {
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  color: #444444;
+  margin-bottom: 1rem;
+}
+
+.card ul {
+  list-style: none;
+  border-top: 1px dashed #cccccc;
+  padding-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.card li {
+  margin-bottom: 0.35rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  color: #666666;
+  font-size: 0.85rem;
+  border-top: 1px solid #d6d1c4;
+}
